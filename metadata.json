@@ -1,0 +1,6 @@
+{
+  "name": "TorCoachingTeacher",
+  "description": "Academic study planner and official syllabus catalog for English-medium students in Bangladesh (Grades 6–12).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
